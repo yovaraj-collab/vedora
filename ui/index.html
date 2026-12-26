@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Vedora</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Home: recent files and added folders -->
+<main id="home" class="screen">
+  <header class="hero">
+    <div class="brand"><img src="icon.svg" alt=""><span>VEDORA</span></div>
+    <div class="hero-tools">
+      <button id="settingsBtn" class="icon" aria-label="Settings and about"></button>
+    </div>
+    <h1>Every document. <span>One simple view.</span></h1>
+    <div class="actions">
+      <button id="openBtn" class="primary"></button>
+      <button id="folderBtn" class="secondary"></button>
+    </div>
+  </header>
+  <div class="shelf">
+    <section id="foldersPart" hidden>
+      <h2>Folders</h2>
+      <div id="folders" class="chips"></div>
+    </section>
+    <section>
+      <div class="row-head">
+        <h2>Recent</h2>
+        <label class="search" id="recentSearch" hidden><span></span><input type="search" placeholder="Search" aria-label="Search recent files"></label>
+        <button id="clearBtn" class="quiet" hidden>Clear all</button>
+      </div>
+      <ul id="recents" class="files"></ul>
+      <div id="empty" class="empty" hidden>
+        <p class="lead">Nothing opened yet</p>
+        <p>PDF, Word, Excel, PowerPoint, EPUB, Markdown, pictures, audio, video, 3D models, CAD drawings and archives all open here.</p>
+        <p id="dropHint">You can also drop a file anywhere on this window.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<!-- A folder, or an archive listed as one -->
+<main id="browse" class="screen" hidden>
+  <header class="bar">
+    <button class="icon back" aria-label="Back"></button>
+    <div class="titles"><b id="browseTitle"></b><small id="browsePath"></small></div>
+    <button id="encodingBtn" class="quiet" hidden>File names</button>
+  </header>
+  <div class="shelf">
+    <div class="row-head">
+      <label class="search"><span></span><input id="browseSearch" type="search" placeholder="Search this folder" aria-label="Search this folder"></label>
+      <select id="sort" aria-label="Sort by">
+        <option value="name">Name</option><option value="modified">Newest</option><option value="size">Largest</option><option value="kind">Type</option>
+      </select>
+    </div>
+    <ul id="items" class="files"></ul>
+    <div id="itemsEmpty" class="empty" hidden><p class="lead">Nothing here</p></div>
+  </div>
+</main>
+
+<!-- One document -->
+<main id="reader" class="screen" hidden>
+  <header class="bar">
+    <button class="icon back" aria-label="Back"></button>
+    <div class="titles"><b id="docTitle"></b><small id="docInfo"></small></div>
+    <div class="tools">
+      <button id="contentsBtn" class="icon" aria-label="Contents" hidden></button>
+      <button id="findBtn" class="icon" aria-label="Find in document" hidden></button>
+      <button id="nightBtn" class="icon" aria-label="Night mode" aria-pressed="false" hidden></button>
+      <button id="turnBtn" class="icon" aria-label="Rotate" hidden></button>
+      <button id="moreBtn" class="icon" aria-label="More" aria-haspopup="menu"></button>
+    </div>
+  </header>
+  <div id="findBar" class="findbar" hidden>
+    <input id="findBox" type="search" placeholder="Find in document" aria-label="Find in document" autocapitalize="none" autocorrect="off" spellcheck="false">
+    <output id="findCount" aria-live="polite"></output>
+    <button id="findPrev" class="icon" aria-label="Previous match"></button>
+    <button id="findNext" class="icon" aria-label="Next match"></button>
+    <button id="findClose" class="icon" aria-label="Close search"></button>
+  </div>
+  <div class="stage">
+    <aside id="contents" hidden><h2>Contents</h2><ol></ol></aside>
+    <div id="frame"></div>
+    <div id="dock" class="dock" hidden>
+      <button id="prevFile" class="icon" aria-label="Previous file" hidden></button>
+      <button id="pageBtn" class="page" hidden></button>
+      <span id="zoomPart" hidden>
+        <button id="zoomOut" class="icon" aria-label="Zoom out"></button>
+        <button id="zoomNow" class="page" aria-label="Reset zoom">100%</button>
+        <button id="zoomIn" class="icon" aria-label="Zoom in"></button>
+      </span>
+      <button id="nextFile" class="icon" aria-label="Next file" hidden></button>
+    </div>
+  </div>
+</main>
+
+<div id="menu" class="menu" role="menu" hidden></div>
+<dialog id="ask"></dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+<div id="busy" class="busy" hidden><i></i></div>
+
+<script src="icons.js"></script>
+<script type="module" src="shell.js"></script>
+</body>
+</html>

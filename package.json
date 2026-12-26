@@ -1,0 +1,17 @@
+{
+  "name": "vedora",
+  "private": true,
+  "description": "Every document. One simple view.",
+  "author": "Yova (https://www.linkedin.com/in/yovaraj)",
+  "license": "MIT",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "android": "tauri android build",
+    "test": "cargo test --workspace"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1"
+  }
+}

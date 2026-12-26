@@ -1,0 +1,16 @@
+[workspace]
+members = ["crates/vedora-core", "src-tauri"]
+resolver = "2"
+
+[workspace.package]
+version = "1.0.3"
+edition = "2021"
+authors = ["Yova <https://www.linkedin.com/in/yovaraj>"]
+license = "MIT"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+panic = "unwind"
+strip = true

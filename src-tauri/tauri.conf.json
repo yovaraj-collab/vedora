@@ -1,0 +1,63 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Vedora",
+  "version": "1.0.3",
+  "identifier": "com.yova.vedora",
+  "build": { "frontendDist": "../ui" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "Vedora",
+        "width": 1180,
+        "height": 820,
+        "minWidth": 360,
+        "minHeight": 480,
+        "backgroundColor": "#071B36",
+        "useHttpsScheme": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src ipc: http://ipc.localhost https://ipc.localhost; frame-src vedora: http://vedora.localhost https://vedora.localhost; base-uri 'none'; form-action 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["deb", "rpm", "appimage", "nsis"],
+    "publisher": "Yova",
+    "copyright": "Copyright (c) 2026 Yova",
+    "homepage": "https://www.linkedin.com/in/yovaraj",
+    "license": "MIT",
+    "licenseFile": "../LICENSE",
+    "category": "Productivity",
+    "shortDescription": "Every document. One simple view.",
+    "longDescription": "Vedora opens PDF, Word, Excel, PowerPoint, EPUB, Markdown, pictures, audio, video, 3D models, CAD drawings and archives in one app, on the device, with nothing sent anywhere.",
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.png", "icons/icon.ico"],
+    "fileAssociations": [
+      { "ext": ["pdf"], "mimeType": "application/pdf", "name": "PDF document", "role": "Viewer" },
+      { "ext": ["epub"], "mimeType": "application/epub+zip", "name": "EPUB book", "role": "Viewer" },
+      { "ext": ["docx"], "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document", "name": "Word document", "role": "Viewer" },
+      { "ext": ["doc"], "mimeType": "application/msword", "name": "Word 97-2003 document", "role": "Viewer" },
+      { "ext": ["xlsx"], "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "name": "Excel workbook", "role": "Viewer" },
+      { "ext": ["xls"], "mimeType": "application/vnd.ms-excel", "name": "Excel 97-2003 workbook", "role": "Viewer" },
+      { "ext": ["pptx"], "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation", "name": "PowerPoint presentation", "role": "Viewer" },
+      { "ext": ["ppt"], "mimeType": "application/vnd.ms-powerpoint", "name": "PowerPoint 97-2003 presentation", "role": "Viewer" },
+      { "ext": ["odt"], "mimeType": "application/vnd.oasis.opendocument.text", "name": "OpenDocument text", "role": "Viewer" },
+      { "ext": ["ods"], "mimeType": "application/vnd.oasis.opendocument.spreadsheet", "name": "OpenDocument spreadsheet", "role": "Viewer" },
+      { "ext": ["rtf"], "mimeType": "application/rtf", "name": "Rich Text document", "role": "Viewer" },
+      { "ext": ["md", "markdown"], "mimeType": "text/markdown", "name": "Markdown document", "role": "Viewer" },
+      { "ext": ["csv"], "mimeType": "text/csv", "name": "CSV table", "role": "Viewer" },
+      { "ext": ["cbz"], "mimeType": "application/vnd.comicbook+zip", "name": "Comic book", "role": "Viewer" },
+      { "ext": ["stl"], "mimeType": "model/stl", "name": "3D model", "role": "Viewer" },
+      { "ext": ["dxf"], "mimeType": "image/vnd.dxf", "name": "CAD drawing", "role": "Viewer" }
+    ],
+    "linux": {
+      "deb": { "section": "text", "recommends": ["gstreamer1.0-libav", "gstreamer1.0-plugins-good"] }
+    },
+    "windows": {
+      "webviewInstallMode": { "type": "downloadBootstrapper" },
+      "nsis": { "installMode": "currentUser", "installerIcon": "icons/icon.ico" }
+    },
+    "android": { "minSdkVersion": 26 }
+  }
+}
