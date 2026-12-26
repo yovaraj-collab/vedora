@@ -5,7 +5,36 @@
 Vedora opens almost any file you are sent, in one app and without a connection. It has no account, no ads and no
 tracking, and on Android it does not even ask for internet access.
 
-![A document open in Vedora](docs/images/reader.png)
+<p align="center"><img src="docs/images/tour.gif" width="800" alt="Opening a PDF, a spreadsheet, a presentation and a book in Vedora, one after another"></p>
+
+## Download
+
+| | |
+| --- | --- |
+| Android 8 or later, 64-bit | [APK](https://github.com/yovaraj-collab/vedora/releases/download/vedora/Vedora_1.0.2.apk) |
+| Windows 10 or 11, 64-bit | [Installer](https://github.com/yovaraj-collab/vedora/releases/download/vedora/Vedora_1.0.3_windows-setup.zip) or [portable](https://github.com/yovaraj-collab/vedora/releases/download/vedora/Vedora_1.0.3_windows-portable.zip), each in a zip to extract first |
+| Linux, 64-bit | [.deb](https://github.com/yovaraj-collab/vedora/releases/download/vedora/Vedora_1.0.1_amd64.deb) for Debian, Ubuntu and Mint, or [.rpm](https://github.com/yovaraj-collab/vedora/releases/download/vedora/Vedora-1.0.1-1.x86_64.rpm) for Fedora and openSUSE |
+
+## See it work
+
+**Read at night, and find a word.** Night mode turns the paper dark, and the search steps from one match to the next.
+
+<p align="center"><img src="docs/images/pdf.gif" width="800" alt="A PDF turned to night mode and back, then searched for the word loans"></p>
+
+**Zoom to the place you point at.** Pinch on a touchscreen or a Windows touchpad, or hold Ctrl and turn the wheel.
+
+<p align="center"><img src="docs/images/word.gif" width="800" alt="Zooming into a Word document and back out"></p>
+
+**Look inside a ZIP without unpacking it.** An archive opens like a folder, and its files open from there.
+
+<p align="center"><img src="docs/images/zip.gif" width="800" alt="Opening notes, a spreadsheet and a 3D model from inside a ZIP archive"></p>
+
+**Turn a 3D model, and read on your phone.**
+
+<p align="center">
+  <img src="docs/images/stl.gif" width="560" alt="Turning a 3D model of a gear">
+  <img src="docs/images/android.gif" width="217" alt="Vedora on an Android phone, showing one kind of document after another">
+</p>
 
 ## What it opens
 
