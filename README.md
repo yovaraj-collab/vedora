@@ -11,7 +11,7 @@ tracking, and on Android it does not even ask for internet access.
 
 | | |
 | --- | --- |
-| Android 8 or later, 64-bit | [APK](https://github.com/yovaraj-collab/vedora/releases/download/vedora/Vedora_1.0.2.apk) |
+| Android 8 or later, 64-bit | [APK](https://github.com/yovaraj-collab/vedora/releases/download/vedora/Vedora_1.0.4.apk) |
 | Windows 10 or 11, 64-bit | [Installer](https://github.com/yovaraj-collab/vedora/releases/download/vedora/Vedora_1.0.3_windows-setup.zip) or [portable](https://github.com/yovaraj-collab/vedora/releases/download/vedora/Vedora_1.0.3_windows-portable.zip), each in a zip to extract first |
 | Linux, 64-bit | [.deb](https://github.com/yovaraj-collab/vedora/releases/download/vedora/Vedora_1.0.1_amd64.deb) for Debian, Ubuntu and Mint, or [.rpm](https://github.com/yovaraj-collab/vedora/releases/download/vedora/Vedora-1.0.1-1.x86_64.rpm) for Fedora and openSUSE |
 
