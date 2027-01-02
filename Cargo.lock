@@ -4230,7 +4230,7 @@ dependencies = [
 
 [[package]]
 name = "vedora"
-version = "1.0.3"
+version = "1.0.4"
 dependencies = [
  "mime_guess",
  "percent-encoding",
@@ -4250,7 +4250,7 @@ dependencies = [
 
 [[package]]
 name = "vedora-core"
-version = "1.0.3"
+version = "1.0.4"
 dependencies = [
  "chardetng",
  "encoding_rs",

@@ -2,6 +2,14 @@
 
 What changed in each version of Vedora. Not every version came out for every system, so each one says where it did.
 
+## 1.0.4 (2 January 2027)
+
+For Android.
+
+### Added
+
+- The privacy policy can be read in the app, under Settings.
+
 ## 1.0.3 (26 December 2026)
 
 For Windows: portable, setup and MSIX.
